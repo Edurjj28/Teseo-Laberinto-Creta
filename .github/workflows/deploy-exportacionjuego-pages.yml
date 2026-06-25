@@ -1,9 +1,3 @@
-# Copia este archivo en tu repositorio como:
-# .github/workflows/deploy-exportacionjuego-pages.yml
-#
-# Requisitos: carpeta exportacionjuego/ en la raíz con index.html y el build WebGL.
-# En GitHub: Settings → Pages → Source → GitHub Actions.
-
 name: Deploy exportacionjuego to GitHub Pages
 
 on:
@@ -36,6 +30,8 @@ jobs:
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
